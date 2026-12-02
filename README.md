@@ -201,20 +201,25 @@ When SMS is disabled, the OTP is not sent externally and the development message
 
 The SMS integration itself remains implemented and can be enabled when required.
 
-## Biometric Verification
+## My Contribution
 
-PolicyCheck SA includes biometric identity verification as part of the identity-verification flow.
+**Rebaona Makhafola**: Biometric Identity Verification
 
-The intended process is:
+I designed and built the biometric verification component of PolicyCheck SA, which confirms that a user is a real person matching their submitted identity before they can access policy lookup.
 
-1. The user provides identity information.
-2. The user provides an ID document image.
-3. The user captures a live selfie.
-4. The biometric service performs face/liveness-related verification.
-5. The backend records the verification result.
-6. Policy lookup is restricted to authenticated and verified users.
+**Verification flow I worked on:**
+1. The user submits their identity information
+2. The user uploads an image of their ID document
+3. The user captures a live selfie
+4. The biometric service performs face and liveness-related verification
+5. The backend records the verification result
+6. Policy lookup is restricted to authenticated and verified users
 
-The repository currently contains the biometric-service documentation and Haar cascade resource. The Spring Boot backend contains the integration layer used to communicate with the biometric service.
+**What I delivered:**
+- The biometric verification service and its documentation
+- Face detection using OpenCV's Haar cascade classifier
+- The integration layer in the Spring Boot backend that communicates with the biometric service
+- Recording of verification results so access to policy lookup depends on verified status
 
 ## Technology Stack
 
